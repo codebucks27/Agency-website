@@ -111,3 +111,5 @@ Use Bun 1.4.2 with Node 22.22.2+, 24.15+ or 26+: `bun install --frozen-lockfile`
 ## Other project
 
 From the creator: SmartHeadshots offers [professional AI headshots](https://www.smartheadshots.ai/professional-headshots) as an optional choice for team profile photos.
+
+Also from the creator: [AI Room Design App for room redesign ideas](https://www.airoomdesignapp.com).
